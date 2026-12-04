@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>Portfólio</title>
+</head>
+
+<body>
+<div class="cursor"></div>
+<script>
+const cursor = document.querySelector(".cursor");
+
+document.addEventListener("mousemove", (e) => {
+    cursor.style.left = e.clientX + "px";
+    cursor.style.top = e.clientY + "px";
+});
+</script>
+
+    <header>
+        <nav class="desktop-menu">
+            <ul>
+                <li><a href="#inicio">inicio</a></li>
+                <li><a href="#eu">eu</a></li>
+                <li><a href="#projetos">projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <main>
+        <section class="inicio" id="inicio">
+            <h1>Início</h1>
+            <div class="projeto">
+                <h2>Portfólio Ghabryel</h2>
+                <p>Bem-vindo ao meu portfólio! Aqui você encontrará tudo sobre mim.
+                    sou Ghabryel, um desenvolvedor web apaixonado por criar experiências digitais envolventes. Com
+                    habilidades em HTML, CSS, busco constantemente aprimorar minhas competências e explorar novas expectativas para entregar projetos de alta qualidade. Navegue pelo meu portfólio para conhecer meus projetos, habilidades e conquistas. Estou sempre em busca de novos desafios e oportunidades para crescer como profissional. Agradeço por visitar meu portfólio e espero que você aproveite a experiência!</p>
+                </p>
+
+            </div>
+        </section>
+        <section class="eu" id="eu">
+            <h1>Sobre mim</h1>
+            <div class="projeto">
+                <h2>Quem sou eu</h2>
+                <p>Sou Ghabryel, um desenvolvedor web apaixonado por criar experiências digitais envolventes. Com
+                    habilidades em HTML, CSS, busco constantemente aprimorar minhas competências e explorar novas
+                    tecnologias para entregar projetos de alta qualidade.</p>
+            </div>
+        </section>
+        <section class="projetos" id="projetos">
+            <h1>Meus Projetos</h1>
+            <div class="projetos">
+                <h2>sobre</h2>
+                <p>Jogo de Acessibilidade para Daltônicos
+                    Projeto de desenvolvimento de um jogo voltado à acessibilidade de pessoas com daltonismo. A proposta
+                    é criar uma experiência interativa e inclusiva, adaptando elementos visuais para facilitar a
+                    identificação de cores e proporcionar uma experiência de jogo mais acessível.
+                    Objetivo: Promover inclusão e acessibilidade por meio da tecnologia.
+                    Diferencial: Desenvolver uma experiência que considere diferentes formas de percepção das cores.
+                    Impacto esperado: Tornar os jogos digitais mais inclusivos e acessíveis a diferentes públicos.</p>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <h3>foto 1</h3>
+                    <img src="images/projetoimagem3.jpeg" alt="Imagem do protagonista">
+                    <p>Imagem do protagonista</p>
+                </div>
+                <div class="card">
+                    <h3>foto 2</h3>
+                    <img src="images/projetoimg2.jpeg" alt="Imagem dos pais do protagonista">
+                    <p>pais do protagonista</p>
+                </div>
+                <div class="card">
+                    <h3>foto 3</h3>
+                    <img src="images/projetoimg1.jpeg" alt="Imagem dos npcs">
+                    <p>npcs</p>
+                </div>
+
+            </div>
+        </section>
+<section id="contato">
+    <h2>Entre em contato</h2>
+
+    <p>Email:</p>
+    <a href="mailto:ghabryelguiot12@gmail.com">
+        Enviar email
+    </a>
+
+    <p>WhatsApp:</p>
+    <a href="https://wa.me/5519997593840" target="_blank">
+        Falar pelo WhatsApp
+    </a>
+</section>
+    </main>
+</body>
+
+</html>
