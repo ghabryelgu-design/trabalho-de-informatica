@@ -1,0 +1,217 @@
+\documentclass[12pt, a4paper]{article}
+% ==============================================================================
+% CONFIGURAÇÃO DE PÁGINA E MARGENS — ABNT NBR 14724:2024
+% Papel A4; margens: superior e esquerda = 3 cm; inferior e direita = 2 cm.
+% ==============================================================================
+\usepackage[a4paper, top=3cm, left=3cm, bottom=2cm, right=2cm, headheight=15pt, headsep=0.5cm]{geometry}
+
+% ==============================================================================
+% CODIFICAÇÃO, IDIOMA E FONTE TIMES (COMPILADOR: pdfLaTeX)
+% ==============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english, portuguese]{babel}
+\usepackage{newtxtext}
+\usepackage{graphicx}
+
+% ==============================================================================
+% LISTAS, ESPAÇAMENTO, PARÁGRAFOS E TABELAS — ABNT NBR 14724:2024 / NBR 6024
+% ==============================================================================
+\usepackage{enumitem}
+\setlist[itemize]{label=-}
+
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{booktabs}
+\usepackage{tabularx}
+
+% Espaçamento 1,5 no texto principal e recuo de 1,25 cm na primeira linha
+\onehalfspacing
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+
+% ==============================================================================
+% PAGINAÇÃO — ABNT NBR 14724:2024
+% Algarismos arábicos, fonte 10 pt, no canto superior direito a partir da Seção 1
+% ==============================================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\fontsize{10}{12}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ==============================================================================
+% TÍTULOS DE SEÇÕES E SUMÁRIO — ABNT NBR 6024 / NBR 6027
+% Seção primária: 12 pt, negrito, caixa alta, sem ponto após o indicativo.
+% Títulos sem indicativo numérico (SUMÁRIO, REFERÊNCIAS): centralizados.
+% ==============================================================================
+\usepackage{titlesec}
+\titleformat{\section}{\normalsize\bfseries}{\thesection}{0.5em}{}
+\titleformat{name=\section,numberless}[block]{\normalsize\bfseries\filcenter}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\titleformat{\subsubsection}{\normalsize\normalfont}{\thesubsubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{0pt}{12pt}
+\titlespacing*{\subsection}{0pt}{12pt}{6pt}
+\titlespacing*{\subsubsection}{0pt}{10pt}{4pt}
+
+\usepackage[titles]{tocloft}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsecfont}{\normalsize\bfseries}
+\renewcommand{\cftsecpagefont}{\normalsize\normalfont}
+\setlength{\cftbeforesecskip}{4pt}
+
+% ==============================================================================
+% AMBIENTE PARA CITAÇÃO DIRETA LONGA (> 3 LINHAS) — ABNT NBR 10520
+% Recuo de 4 cm da margem esquerda, fonte 10 pt, espaçamento simples, sem aspas.
+% ==============================================================================
+\newenvironment{citacaolonga}{%
+  \begin{list}{}{%
+    \setlength{\leftmargin}{4cm}%
+    \setlength{\rightmargin}{0cm}%
+    \setlength{\topsep}{12pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\partopsep}{0pt}%
+  }%
+  \item\relax\begin{singlespace}\fontsize{10}{12}\selectfont
+}{%
+  \end{singlespace}\end{list}%
+}
+
+% ==============================================================================
+% HYPERREF E REFERÊNCIAS DINÂMICAS ABNT (abntex2cite — rápido no Overleaf)
+% ==============================================================================
+\usepackage[hidelinks, pdfencoding=auto]{hyperref}
+\usepackage[alf, abnt-emphasize=bf]{abntex2cite}
+
+\begin{document}
+
+% ==============================================================================
+% ELEMENTO PRÉ-TEXTUAL: CAPA (NÃO CONTADA E NÃO NUMERADA — NBR 14724:2024)
+% ==============================================================================
+\pagenumbering{alph}
+\pagestyle{empty}
+\begin{singlespace}
+\begin{center}
+  \textbf{ESCOLA ESTADUAL DE EDUCAÇÃO PROFISSIONAL PROFESSORA ELSA MARIA PORTO COSTA LIMA}\\[0.4cm]
+  \textbf{CURSO TÉCNICO EM INFORMÁTICA}\\[1.4cm]
+  \textbf{NOME COMPLETO DO ALUNO}
+
+  \vfill
+
+  \textbf{TÍTULO DO TRABALHO: SUBTÍTULO (SE HOUVER)}
+
+  \vfill
+
+  Aracati-CE\\
+  20XX
+\end{center}
+\end{singlespace}
+\clearpage
+
+% ==============================================================================
+% ELEMENTO PRÉ-TEXTUAL: FOLHA DE ROSTO (ABNT NBR 14724:2024)
+% Primeira página contada (página 1), porém sem numeração visível.
+% ==============================================================================
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\thispagestyle{empty}
+\begin{singlespace}
+\begin{center}
+  \textbf{NOME COMPLETO DO ALUNO}
+\end{center}
+
+\vfill
+
+\begin{center}
+  \textbf{TÍTULO DO TRABALHO: SUBTÍTULO (SE HOUVER)}
+\end{center}
+
+\vspace{2cm}
+
+\noindent\hfill
+\begin{minipage}{0.5\textwidth}
+  \setlength{\parindent}{0pt}
+  Trabalho científico apresentado ao Curso Técnico em Informática da Escola Estadual de Educação Profissional Professora Elsa Maria Porto Costa Lima, em Aracati-CE, como requisito parcial de avaliação na disciplina de {[}Nome da Disciplina{]}.
+
+  \vspace{0.8cm}
+  \noindent Professor(a): Arthur Germano de Oliveira
+\end{minipage}
+
+\vfill
+
+\begin{center}
+  Aracati-CE\\
+  20XX
+\end{center}
+\end{singlespace}
+\clearpage
+
+% ==============================================================================
+% ELEMENTO PRÉ-TEXTUAL: SUMÁRIO (ABNT NBR 6027)
+% Contado, porém sem numeração visível.
+% ==============================================================================
+\thispagestyle{empty}
+\renewcommand{\contentsname}{SUMÁRIO}
+\begin{singlespace}
+  \tableofcontents
+\end{singlespace}
+\clearpage
+
+% ==============================================================================
+% ELEMENTOS TEXTUAIS (NUMERAÇÃO VISÍVEL A PARTIR DESTA PÁGINA — NBR 14724:2024)
+% ==============================================================================
+\pagestyle{fancy}
+
+% ------------------------------------------------------------------------------
+% SEÇÃO 1
+% ------------------------------------------------------------------------------
+\section{INTRODUÇÃO}
+
+{[}Apresente aqui a introdução do trabalho científico, contextualizando o tema escolhido dentro da área de Informática, a problematização e a justificativa (relevância acadêmica, tecnológica ou social da pesquisa). Em seguida, indique claramente o objetivo geral e os objetivos específicos que nortearam o desenvolvimento do estudo no âmbito do Curso Técnico em Informática da EEEP Profª Elsa Maria Porto Costa Lima.{]}
+
+{[}Para citações dinâmicas com o arquivo \texttt{referencias.bib}, utilize o comando \texttt{\textbackslash cite\{chave\}} no fim da frase \cite{abnt10520} ou \texttt{\textbackslash citeonline\{chave\}} quando o autor fizer parte do texto, como define \citeonline{abnt14724}.{]}
+
+% Exemplo de uso da citação direta longa (mais de 3 linhas — NBR 10520):
+% \begin{citacaolonga}
+%   Insira aqui o trecho transcrito com mais de três linhas, sem aspas, com recuo
+%   de 4 cm, fonte tamanho 10 e espaçamento simples entre linhas \cite[p. 10]{exemplo_livro}.
+% \end{citacaolonga}
+
+\clearpage
+
+% ------------------------------------------------------------------------------
+% SEÇÃO 2
+% ------------------------------------------------------------------------------
+\section{DESENVOLVIMENTO}
+
+{[}Desenvolva aqui a fundamentação teórica e a execução técnica da pesquisa. Apresente os principais conceitos e autores que embasam o tema, detalhando a metodologia adotada (tipo de pesquisa, etapas de construção, testes ou coleta de dados), as tecnologias, linguagens de programação, ferramentas de hardware ou software utilizadas e, por fim, a apresentação e discussão dos resultados alcançados.{]}
+
+% Caso deseje subdividir o desenvolvimento em seções secundárias (ABNT NBR 6024), utilize:
+% \subsection{Referencial Teórico}
+% \subsection{Metodologia e Ferramentas Utilizadas}
+% \subsection{Resultados e Discussão}
+
+\clearpage
+
+% ------------------------------------------------------------------------------
+% SEÇÃO 3
+% ------------------------------------------------------------------------------
+\section{CONCLUSÃO}
+
+{[}Sintetize os principais resultados obtidos ao longo do trabalho científico, retomando os objetivos apresentados na introdução para verificar se foram alcançados. Destaque as contribuições teóricas e práticas da pesquisa para a área de Informática e para a comunidade escolar da EEEP Profª Elsa Maria Porto Costa Lima, apontando também possíveis melhorias ou desdobramentos para trabalhos futuros.{]}
+
+\clearpage
+
+% ==============================================================================
+% ELEMENTO PÓS-TEXTUAL: REFERÊNCIAS (ABNT NBR 6023)
+% ==============================================================================
+\renewcommand{\refname}{REFERÊNCIAS}
+\phantomsection
+\addcontentsline{toc}{section}{REFERÊNCIAS}
+\begin{singlespace}
+\raggedright
+\bibliography{referencias}
+\end{singlespace}
+
+\end{document}
