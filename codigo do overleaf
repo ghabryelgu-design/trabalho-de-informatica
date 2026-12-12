@@ -95,16 +95,16 @@
 \begin{center}
   \textbf{ESCOLA ESTADUAL DE EDUCAÇÃO PROFISSIONAL PROFESSORA ELSA MARIA PORTO COSTA LIMA}\\[0.4cm]
   \textbf{CURSO TÉCNICO EM INFORMÁTICA}\\[1.4cm]
-  \textbf{NOME COMPLETO DO ALUNO}
+  \textbf{GHABRYEL OLIVEIRA GUIOT}
 
   \vfill
 
-  \textbf{TÍTULO DO TRABALHO: SUBTÍTULO (SE HOUVER)}
+  \textbf{TRABALHO DE HTML/CSS}
 
   \vfill
 
   Aracati-CE\\
-  20XX
+  2026
 \end{center}
 \end{singlespace}
 \clearpage
@@ -118,13 +118,13 @@
 \thispagestyle{empty}
 \begin{singlespace}
 \begin{center}
-  \textbf{NOME COMPLETO DO ALUNO}
+  \textbf{GHABRYEL OLIVEIRA GUIOT}
 \end{center}
 
 \vfill
 
 \begin{center}
-  \textbf{TÍTULO DO TRABALHO: SUBTÍTULO (SE HOUVER)}
+  \textbf{TRABALHO DE HTML/CSS}
 \end{center}
 
 \vspace{2cm}
@@ -132,7 +132,7 @@
 \noindent\hfill
 \begin{minipage}{0.5\textwidth}
   \setlength{\parindent}{0pt}
-  Trabalho científico apresentado ao Curso Técnico em Informática da Escola Estadual de Educação Profissional Professora Elsa Maria Porto Costa Lima, em Aracati-CE, como requisito parcial de avaliação na disciplina de {[}Nome da Disciplina{]}.
+  Trabalho científico apresentado ao Curso Técnico em Informática da Escola Estadual de Educação Profissional Professora Elsa Maria Porto Costa Lima, em Aracati-CE, como requisito parcial de avaliação na disciplina de {[}HTML/CSS{]}.
 
   \vspace{0.8cm}
   \noindent Professor(a): Arthur Germano de Oliveira
@@ -142,7 +142,7 @@
 
 \begin{center}
   Aracati-CE\\
-  20XX
+  2026
 \end{center}
 \end{singlespace}
 \clearpage
@@ -168,9 +168,24 @@
 % ------------------------------------------------------------------------------
 \section{INTRODUÇÃO}
 
-{[}Apresente aqui a introdução do trabalho científico, contextualizando o tema escolhido dentro da área de Informática, a problematização e a justificativa (relevância acadêmica, tecnológica ou social da pesquisa). Em seguida, indique claramente o objetivo geral e os objetivos específicos que nortearam o desenvolvimento do estudo no âmbito do Curso Técnico em Informática da EEEP Profª Elsa Maria Porto Costa Lima.{]}
+{[}O presente trabalho tem como tema o desenvolvimento de um portfólio pessoal utilizando as tecnologias HTML e CSS, dentro da área de Informática e Desenvolvimento Web. O projeto foi desenvolvido com o objetivo de apresentar informações pessoais, habilidades, conhecimentos e projetos realizados por um estudante do Curso Técnico em Informática da EEEP Profª Elsa Maria Porto Costa Lima.
 
-{[}Para citações dinâmicas com o arquivo \texttt{referencias.bib}, utilize o comando \texttt{\textbackslash cite\{chave\}} no fim da frase \cite{abnt10520} ou \texttt{\textbackslash citeonline\{chave\}} quando o autor fizer parte do texto, como define \citeonline{abnt14724}.{]}
+A problematização que norteou o desenvolvimento do trabalho foi: como utilizar as tecnologias de desenvolvimento web para criar um portfólio digital que apresente informações pessoais e projetos de maneira organizada, atrativa e acessível aos visitantes?
+
+A escolha desse tema justifica-se pela importância do desenvolvimento web no mercado de trabalho atual, além da necessidade de desenvolver habilidades práticas na criação de páginas e experiências digitais. O portfólio também possui relevância social e profissional, pois permite divulgar trabalhos, demonstrar conhecimentos e facilitar o contato com possíveis clientes e oportunidades profissionais.
+
+OBJETIVO GERAL
+Desenvolver um portfólio pessoal utilizando HTML e CSS, com o propósito de apresentar informações sobre o estudante, seus conhecimentos, projetos desenvolvidos e formas de contato por meio de uma página web.
+
+OBJETIVOS ESPECÍFICOS
+Aplicar os conhecimentos adquiridos durante o Curso Técnico em Informática na construção de uma página web.
+Utilizar HTML para estruturar o conteúdo do portfólio.
+Utilizar CSS para estilizar e organizar os elementos visuais da página.
+Criar seções para apresentar informações pessoais, projetos e contatos.
+Desenvolver uma interface organizada e de fácil navegação.
+Divulgar projetos desenvolvidos durante o processo de aprendizagem.
+Aprimorar os conhecimentos em desenvolvimento web e programação.{]}
+
 
 % Exemplo de uso da citação direta longa (mais de 3 linhas — NBR 10520):
 % \begin{citacaolonga}
@@ -185,7 +200,23 @@
 % ------------------------------------------------------------------------------
 \section{DESENVOLVIMENTO}
 
-{[}Desenvolva aqui a fundamentação teórica e a execução técnica da pesquisa. Apresente os principais conceitos e autores que embasam o tema, detalhando a metodologia adotada (tipo de pesquisa, etapas de construção, testes ou coleta de dados), as tecnologias, linguagens de programação, ferramentas de hardware ou software utilizadas e, por fim, a apresentação e discussão dos resultados alcançados.{]}
+{[}O desenvolvimento web é uma área da Informática responsável pela criação de páginas e aplicações para a internet. Para isso, são utilizadas tecnologias como HTML, CSS e JavaScript.
+
+O HTML é utilizado para estruturar os conteúdos da página, como títulos, textos, imagens e links. O CSS é responsável pela aparência visual, permitindo organizar cores, fontes e espaçamentos. Já o JavaScript permite adicionar funcionalidades e interações.
+
+O portfólio digital é uma ferramenta importante para apresentar informações pessoais, habilidades e projetos, contribuindo para a divulgação dos conhecimentos e experiências do desenvolvedor.
+
+2.2 Metodologia e execução técnica
+O projeto foi desenvolvido por meio de uma pesquisa aplicada e descritiva, com o objetivo de criar um portfólio pessoal utilizando tecnologias web.
+
+Inicialmente, foi planejada a estrutura da página, dividida em quatro seções: início, sobre mim, projetos e contato. Em seguida, foi utilizada a linguagem HTML para organizar os conteúdos, enquanto o CSS foi destinado à estilização dos elementos. Também foi utilizado JavaScript para criar um cursor personalizado que acompanha o movimento do mouse.
+
+As ferramentas utilizadas foram um computador, um editor de código e um navegador para visualizar e verificar o funcionamento da página.
+
+2.3 Resultados alcançados
+Como resultado, foi desenvolvido um portfólio digital que apresenta informações pessoais, conhecimentos e projetos realizados pelo estudante. A página também possui imagens ilustrativas e links para contato por e-mail e WhatsApp.
+
+O desenvolvimento permitiu colocar em prática os conhecimentos adquiridos no Curso Técnico em Informática da EEEP Profª Elsa Maria Porto Costa Lima, contribuindo para o aprendizado e aprimoramento das habilidades em desenvolvimento web.{]}
 
 % Caso deseje subdividir o desenvolvimento em seções secundárias (ABNT NBR 6024), utilize:
 % \subsection{Referencial Teórico}
@@ -199,19 +230,19 @@
 % ------------------------------------------------------------------------------
 \section{CONCLUSÃO}
 
-{[}Sintetize os principais resultados obtidos ao longo do trabalho científico, retomando os objetivos apresentados na introdução para verificar se foram alcançados. Destaque as contribuições teóricas e práticas da pesquisa para a área de Informática e para a comunidade escolar da EEEP Profª Elsa Maria Porto Costa Lima, apontando também possíveis melhorias ou desdobramentos para trabalhos futuros.{]}
+{[}Ao longo do desenvolvimento deste trabalho, foi possível criar um portfólio pessoal utilizando as tecnologias HTML, CSS e JavaScript, alcançando o objetivo principal de apresentar informações pessoais, conhecimentos, projetos e formas de contato por meio de uma página web.
+
+Os objetivos específicos também foram alcançados, pois foram aplicados conhecimentos de programação, desenvolvida a estrutura da página, organizadas as seções e adicionados recursos visuais e interativos. Além disso, o projeto proporcionou o aprimoramento das habilidades relacionadas ao desenvolvimento web.
+
+Como contribuição para a área de Informática e para a comunidade escolar da EEEP Profª Elsa Maria Porto Costa Lima, o trabalho demonstra na prática a importância da tecnologia na criação de soluções digitais e na divulgação de projetos desenvolvidos pelos estudantes.
+
+Para trabalhos futuros, poderão ser realizadas melhorias, como adaptar o portfólio para celulares, adicionar novas animações, aprimorar o design e incluir outros projetos. Dessa forma, o trabalho representa uma importante experiência de aprendizagem e desenvolvimento de conhecimentos na área da Informática.{]}
 
 \clearpage
 
 % ==============================================================================
 % ELEMENTO PÓS-TEXTUAL: REFERÊNCIAS (ABNT NBR 6023)
 % ==============================================================================
-\renewcommand{\refname}{REFERÊNCIAS}
-\phantomsection
-\addcontentsline{toc}{section}{REFERÊNCIAS}
-\begin{singlespace}
-\raggedright
-\bibliography{referencias}
-\end{singlespace}
+
 
 \end{document}
